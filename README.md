@@ -1,0 +1,2 @@
+# Program-to-print-an-integer-in-octal-and-hexadecimal.
+Program read an integer from the user and displays it in different number systems. In C, an integer can be printed in octal and hexadecimal formats using format specifiers in printf(). The %o specifier prints the value in octal and %x or %X prints it in hexadecimal. The program takes an integer input and shows its equivalent values in both formats.
